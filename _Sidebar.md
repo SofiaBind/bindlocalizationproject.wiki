@@ -16,14 +16,6 @@
  - [Team Page](./SQL-Tools-on-Linux-Team-Page)
  - [News](./SQL-Tools-on-Linux-Project-News)
  - [Contributors](./SQL-Tools-on-Linux-Localization-Contributors)
-### Team Explorer Everywhere
- - [Team Page](./Team-Explorer-Everywhere-Team-Page)
- - [News](./Team-Explorer-Everywhere-Project-News)
- - [Contributors](./Team-Explorer-Everywhere-Contributors)
-### VS Code 
- - [Team Page](./Visual-Studio-Code-Community-Localization-Project)
- - [News](./VS-Code-community-localization-project-news)
- - [Contributors](./VS-code-Community-Localization-Contributors)
 
 # Reports
  - [Translation Status Dashboard](https://microsoftl10n.github.io/)
