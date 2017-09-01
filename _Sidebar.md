@@ -1,4 +1,4 @@
-[[[http://bindtuning2017-ci.azurewebsites.net/images/bt.logo_blue.png|alt="BindTuning Logo"|height=65px|width=240px]]](http://bindtuning.com/)
+[[[http://bindtuning2017-ci.azurewebsites.net/images/bt.logo_blue.png|alt="BindTuning Logo"|height=45px|width=240px]]](http://bindtuning.com/)
 
 Data-Driven Documents
 ===============
