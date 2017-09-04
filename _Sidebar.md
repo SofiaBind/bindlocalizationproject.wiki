@@ -16,7 +16,7 @@
 ## Active Project
  
 ### BT-Alerts Web Part
- - [Documentation] 
+ - [Documentation](./BT-Alerts)
 
 ### BT-Calendar Web Part
  - [Documentation] 
