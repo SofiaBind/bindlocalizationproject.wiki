@@ -194,6 +194,8 @@
     "webpart_errors_option_always"		: "Always Show",
     "webpart_errors_option_never"		: "Never Show",
 
+
+### WEB PART MESSAGES LIST 
       "webpart_messages": {
     "new_notification"			: "New Notification",
     "cache_warning"				: "With this option enabled, the web part will not update until the properties are saved or you add a new item using the web par t\'s forms.",
