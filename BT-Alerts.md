@@ -193,3 +193,50 @@
     "webpart_errors_option_edit"		: "Show In Edit Mode Only",
     "webpart_errors_option_always"		: "Always Show",
     "webpart_errors_option_never"		: "Never Show",
+
+      "webpart_messages": {
+    "new_notification"			: "New Notification",
+    "cache_warning"				: "With this option enabled, the web part will not update until the properties are saved or you add a new item using the web par t\'s forms.",
+    "cache_limited_warning"		: "Browsers have limited space available for local storage. Other web parts or scripts resorting to LocalStorage may lose functionality when it becomes full.",
+    "saved_successfully"		: "Web part properties saved successfully",
+    "something_wrong"			: "Oops, something went wrong:",
+    "alert_success"				: "Alert successfuly created",
+    "alert_update_success"		: "Alert successfuly updated",
+    "alert_delete_success"		: "Alert was successfully deleted.",
+    "failed_delete_alert"		: "Failed to delete Alert:",
+    "failed_retrieve_data"		: "Failed to retrieve alert data:",
+    "saving"					: "Saving...",
+    "save_changes"				: "Save Changes",
+
+    "webpart_not_configured"	: "This Web Part is not fully configured.",
+    "list_not_connected"		: "Open the Web Part properties and connect it to a list.",
+
+    "couldnt_load_list"			: "It seems we couldn't load the provided list. Please make sure you typed the correct URL.",
+    "any_questions"				: "If you have any questions on how to implement the web part, please check the user guide.",
+    "provided_list_url"			: "Provided List Url:",
+    "list_empty"				: "Your list is empty. Please add data to your list.",
+    "no_entries"				: "No entries to display",
+    "url_doesnt_match"			: "The inserted URL does not match any existing video in the Video Portal",
+    "check_provider"			: "Please check if the video provider name is typed correctly in the markdown.",
+    "allowed_providers"			: "Allowed providers: Youtube, Vimeo or Video Portal",
+    "update_available"			: "BindTuning Web Parts update available.",
+    "update"					: "Update",
+    "updating"					: "Updating web parts...",
+    "failed_save_properties"	: "Failed to save properties: ",
+    "failed_get_properties"		: "Failed to get properties from webpart: ",
+     "localstorage_full"		: "Localstorage is full and the web part was not succesfully cached.",
+     "remove_sure"				: "Are you sure you want to remove this alert?",
+
+    "saving"					: "saving...",
+    "save_changes"				: "save changes",
+    "save"						: "Save",
+    "save_create"				: "Save and create another",
+    "save_adding"				: "Adding..."
+  },
+
+  "webpart_custom_form": {
+    "properties_copied"			: "Properties copied successfully",
+    "page_checked_heading" 		: "Page is checked in!",
+    "page_checked_desc" 		: "Check Out the page and save the web part for these changes to take effect.",
+    "2_alignment"				: "Please select 2 alignment values.",
+  }
