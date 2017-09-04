@@ -17,40 +17,30 @@
  
 ### BT-Alerts Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Calendar Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Documents Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Filters Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Links Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Maps Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-News Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Responsive Video Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Slider Web Part
  - [Documentation] 
- - [Localization File]
 
 ### BT-Tiles Web Part
  - [Documentation] 
- - [Localization File]
