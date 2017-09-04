@@ -236,7 +236,7 @@
     "save_adding"				: "Adding..."
   },
 
-  "webpart_custom_form": {
+    "webpart_custom_form": {
     "properties_copied"			: "Properties copied successfully",
     "page_checked_heading" 		: "Page is checked in!",
     "page_checked_desc" 		: "Check Out the page and save the web part for these changes to take effect.",
