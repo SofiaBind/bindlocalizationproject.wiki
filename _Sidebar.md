@@ -6,25 +6,51 @@
 
 # Localization Project
  - [About the project](./Localization-Project)
-
- - [Getting Started] (./Getting-Started)
-
-
-
-
-
-### SQL Tools On Linux
- - [Team Page](./SQL-Tools-on-Linux-Team-Page)
- - [News](./SQL-Tools-on-Linux-Project-News)
- - [Contributors](./SQL-Tools-on-Linux-Localization-Contributors)
-
-# Reports
- - [Translation Status Dashboard](https://microsoftl10n.github.io/)
- - [Newsletters](./Newsletters)
- - [Webinar](./Webinar)
  
-# Tips & Resources 
-- [How to Contribute to Community Projects](https://docs.transifex.com/translation/suggesting-translations-for-crowdsourced-projects)
+## Getting Started
+ - [Getting Started] (./Getting-Started)
+ - [Translation Tips] 
+ - [Need Help or Report an Issue]
+ - [FAQ]
 
-# Technical Documentation
-- [How to contribute to Docs.microsoft.com](https://github.com/Microsoft/Localization/wiki/Contribute-to-docs.microsoft.com)
+## Active Project
+ 
+### BT-Alerts Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Calendar Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Documents Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Filters Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Links Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Maps Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-News Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Responsive Video Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Slider Web Part
+ - [Documentation] 
+ - [Localization File]
+
+### BT-Tiles Web Part
+ - [Documentation] 
+ - [Localization File]
