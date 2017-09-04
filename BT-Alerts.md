@@ -14,7 +14,7 @@
 
 
 
-## NEW NOTIFICATION / EDIT NOTIFICATION
+### NEW NOTIFICATION / EDIT NOTIFICATION
 
 ![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/modalheading.png?raw=true)
 
@@ -53,7 +53,7 @@
 
 
 
-## NOTIFICATION STYLES
+### NOTIFICATION STYLES
 
 ![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/notificationstyles.png?raw=true)
 
@@ -87,7 +87,7 @@
     "placement_options_horizontal_left"		: "Left",
     "placement_options_horizontal_center"	: "Center",
 
-## NOTIFICATION SETTINGS
+### NOTIFICATION SETTINGS
 
 ![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/notificationsettings.png?raw=true)
 
@@ -106,9 +106,90 @@
 
     "target_users_label"				: "Target Users",
 
-    "btn_cancel"						: "Cancel",
+
+### BUTTONS
+
+![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/buttons.png?raw=true)
+
+        "btn_cancel"						: "Cancel",
     "btn_preview"						: "Preview",
     "btn_save"							: "Save",
     "btn_save_changes"					: "Save Changes",
     "btn_save_create"					: "Save and Create Another",
     "btn_continue_editing"				: "Continue Editing"
+
+
+### WEB PART PROPERTIES
+
+    "webpart_properties_heading"		: "Web Part Properties",
+
+### ALERT OPTIONS
+
+![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/alertsoptions.png?raw=true)
+
+    "alert_options_heading"				: "Alert Options",
+    "settings_source_label"				: "Settings Source",
+    "settings_source_nothing"			: "Nothing Selected",
+    "settings_source_copy"				: "Copy",
+    "settings_source_copy_success"		: "Properties copied successfully.",
+
+### LIST SETTINGS
+
+![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/listsettings.png?raw=true)
+
+    "list_settings_heading"				: "List Settings",
+
+    "list_url_label"					: "List Url",
+    "list_url_placeholder"				: "e.g. https://bindtuning.sharepoint.com/Lists/Alerts/AllItems.aspx",
+    "styles_master_label"				: "Styles from master",
+    "styles_master_checkbox"			: "Inherit",
+
+### ADVANCED OPTIONS
+
+![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/advancedoptions.png?raw=true)
+
+    "advanced_options_heading"			: "Advanced Options",
+    "caching_label"						: "Caching",
+    "caching_option_nocaching"			: "No Caching (Updates Every Page Load)",
+    "caching_option_page"				: "Page Caching (updates when web part is saved)",
+    "caching_option_localstorage"		: "Local Storage Caching (updates every 30 minutes)",
+    "caching_add_new_warning"			: "With this option enabled, the web part will not update until the properties are saved or you add a new item using the web part's forms.",
+    "caching_user_targetting_warning"	: "Links with user targetting will not be displayed using this option.",
+    "caching_limited_space_warning"		: "Browsers have limited space available for local storage. Other web parts or scripts resorting to LocalStorage may lose functionality when it becomes full.",
+    "language_label"					: "Language",
+    "some_texts_warning"				: "Some texts may not be updated until the page gets refreshed.",
+
+
+
+### WEB PART APPEARANCE
+
+![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/wpappearance.png?raw=true)
+
+    "webpart_appearance"				: "Web Part Appearance",
+
+    "chrome_type_label"					: "Chrome Type",
+    "chrome_type_option_default"		: "Default",
+    "chrome_type_option_none"			: "None",
+    "chrome_type_option_title_border"	: "Title and Border",
+    "chrome_type_option_title"			: "Title Only",
+    "chrome_type_option_border"			: "Border Only",
+    "webpart_title_label"				: "Web Part Title",
+    "webpart_title_default_text"		: "BindTuning Calendar",
+    "webpart_url_label"					: "Web Part URL",
+    "webpart_tooltip_label"				: "Web Part Tooltip",
+    "webpart_tooltip_default_text"		: "Centrally manage alerts and notifications within your site collection, with rich alert layouts, and targeting individual users or security groups in your Active Directory.",
+    "rtl_label"							: "Right to Left",
+    "rtl_checkbox_label"				: "Active",
+
+
+### WEB PART MESSAGES
+
+![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/wpmessages.png?raw=true)
+
+
+     "webpart_messages"					: "Web Part Messages",
+
+    "webpart_errors_label"				: "Web Part errors",
+    "webpart_errors_option_edit"		: "Show In Edit Mode Only",
+    "webpart_errors_option_always"		: "Always Show",
+    "webpart_errors_option_never"		: "Never Show",
