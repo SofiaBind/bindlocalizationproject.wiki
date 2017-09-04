@@ -2,15 +2,15 @@
 
 ![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/toolbar_alerts.gif?raw=true)
 
-    "webpart_toolbar": {
+    webpart_toolbar": {
     "webpart_name"		: "Alerts",
-    "new_entry"		: "Create new Alert",
+    "new_entry"			: "Create new Alert",
     "properties"		: "Webpart Properties",
-    "manage"		: "Manage Alerts",
-    "list"			: "Alerts List",
-    "version"		: "Version",
+    "manage"			: "Manage Alerts",
+    "list"				: "Alerts List",
+    "version"			: "Version",
     "preview_mode"		: "Preview mode"
-  }
+
 
 
 
@@ -27,28 +27,29 @@
     "title_label"			: "Title",
     "title_placeholder"		: "e.g. Report delivery tomorrow",
 
-    "text_label"				: "Text",
-    "text_markdown_label"			: "Text",
-    "text_hyperlink_type_text"		: "Text Link",
-    "text_hyperlink_type_tiny_button"	: "Tiny button",
-    "text_hyperlink_type_small_button"	: "Small button",
-    "text_hyperlink_type_medium_button"	: "Medium button",
-    "text_hyperlink_type_large_button"	: "Large button",
-    "text_hyperlink_address"		: "Address",
-    "text_hyperlink_display_text"		: "Display text",
-    "text_hyperlink_bg_color"		: "e.g. #000000",
-    "text_hyperlink_text_color"		: "Text color",
-    "text_hyperlink_new_window"		: "Open in new window",
-    "text_hyperlink_btn_apply"		: "Ok",
+    "text_label"							: "Text",
+    "text_markdown_label"					: "Text",
+    "text_hyperlink_type_text"				: "Text Link",
+    "text_hyperlink_type_tiny_button"		: "Tiny button",
+    "text_hyperlink_type_small_button"		: "Small button",
+    "text_hyperlink_type_medium_button"		: "Medium button",
+    "text_hyperlink_type_large_button"		: "Large button",
+    "text_hyperlink_address"				: "Address",
+    "text_hyperlink_display_text"			: "Display text",
+    "text_hyperlink_bg_color"				: "e.g. #000000",
+    "text_hyperlink_text_color"				: "Text color",
+    "text_hyperlink_new_window"				: "Open in new window",
+    "text_hyperlink_btn_apply"				: "Ok",
 
-    "text_image_alt_placeholder"		: "Alt text",
-    "text_image_path_placeholder"		: "Image path",
-    "text_image_btn_apply"			: "Ok",
+    "text_image_alt_placeholder"			: "Alt text",
+    "text_image_path_placeholder"			: "Image path",
+    "text_image_btn_apply"					: "Ok",
 
-    "text_video_path_placeholder"		: "Video path",
-    "text_video_btn_apply"		        : "Ok",
-    "text_info"				: "We support Markdown. Check syntax rules ",
-    "text_info_here"			: "here",
+    "text_video_path_placeholder"			: "Video path",
+    "text_video_btn_apply"					: "Ok",
+    "text_info"								: "We support Markdown. Check syntax rules ",
+    "text_info_here"						: "here",
+
 
 
 
@@ -90,7 +91,7 @@
 
 ![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/notificationsettings.png?raw=true)
 
-        "settings_heading"						: "Notification Settings",
+         "settings_heading"						: "Notification Settings",
 
     "autohide_label"					: "Auto-hide Delay",
     "autohide_seconds"					: "Seconds",
@@ -111,4 +112,3 @@
     "btn_save_changes"					: "Save Changes",
     "btn_save_create"					: "Save and Create Another",
     "btn_continue_editing"				: "Continue Editing"
-  },
