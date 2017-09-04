@@ -1,0 +1,1 @@
+![](https://github.com/SofiaBind/bindlocalizationproject/blob/master/BT-Web%20Parts/BT-Alerts/Alerts-assets/advancedoptions.png?raw=true)
