@@ -1,16 +1,17 @@
 [[[http://bindtuning2017-ci.azurewebsites.net/images/bt.logo_blue.png|alt="BindTuning Logo"|height=45px|width=240px]]](http://bindtuning.com/)
 
-# Getting Started
- - [Projects Overview](./Active-Projects)
- - [Joining a Project](./Localize-an-Open-Source-Product-through-Transifex)
- - [Translation Tips](./Translation-Tips-and-Tricks)
- - [Need help or reporting issue](https://github.com/Microsoft/Localization/wiki/Need-help-or-report-an-issue)
- - [Groups and Discussion](./Groups-and-Discussions)
- - [FAQ](./FAQ)
+# Who are we?
+ - [About Us](./About-Us)
+ - [What are Web Parts](./What-are-Web-Parts)
+
+# Localization Project
+ - [About the project](./Localization-Project)
+
+ - [Getting Started] (./Getting-Started)
 
 
 
-# [Active Projects](./Active-Projects)
+
 
 ### SQL Tools On Linux
  - [Team Page](./SQL-Tools-on-Linux-Team-Page)
