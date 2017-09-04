@@ -8,7 +8,7 @@
  - [About the project](./Localization-Project)
  
 ## Getting Started
- - [Getting Started] (./Getting-Started)
+ - [Getting Started](./Getting-Started)
  - [Translation Tips] 
  - [Need Help or Report an Issue]
  - [FAQ]
