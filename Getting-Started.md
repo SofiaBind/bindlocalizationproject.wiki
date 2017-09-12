@@ -39,18 +39,18 @@ To add support for other languages to the web parts, please proceed as follows:
 - Go to [BT - Web Parts](https://github.com/SofiaBind/bindlocalizationproject/tree/master/BT-Web%20Parts) and choose the web part that you want to translate.
 - Open the respective web part folder and search for the **"webpartname" en-us.js** file;
 - Open it and copy all the content.
-- Then, create a new file inside the web part folder and rename it **"webpartname" "language". "version".js**. Inside this file, you can paste the content that you've copied before and start the strings translation. Start by changing the property lang from **en-us** to the **new language**.
+- Then, create a new file inside the web part folder and rename it **"webpartname" "language". "version".js**. Inside this file you can paste the content that you've copied before and start the strings' translation. Start by changing the property lang from **en-us** to the **new language**.
 -Once you translate all the strings to your new language use [this](https://jscompress.com/) (or another) web application to compress your file.
 - Save it. If you are translating the **Tiles:** 3.5.1.14 JSON file, please save it as  **"Tiles" "newlanguage".3.5.1.14.js**
 
 ## IF YOU WANT TO INSTALL THE WEB PART
 
-_Before starting SharePoint Designer is required in order to accomplish the steps described in this article. If you need to download it please follow this [link](https://www.microsoft.com/en-us/download/details.aspx?id=35491)._
+_Before starting, SharePoint Designer is required in order to accomplish the steps described in this article. If you need to download it, please follow this [link](https://www.microsoft.com/en-us/download/details.aspx?id=35491)._
 
-Please go to [bindtuning.com](bindtuning.com/webparts) and click **Start your free trial** and follow the instructions.
+Please go to [bindtuning.com](bindtuning.com/webparts), click **Start your free trial** and follow the instructions.
 [Here](https://support.bind.pt/hc/en-us/articles/212173366-Install-a-WSP-web-part-sandbox-) you'll find a tutorial to help you in the installation process.
 
-After that, you can find the **Web part Documentation** link in the readme.md file, inside the web part folder, here: [BT - Web Parts](https://github.com/SofiaBind/bindlocalizationproject/tree/master/BT-Web%20Parts). After reading it, you'll be able to work with the web part.<br>
+After that you can find the **Web part Documentation** link in the readme.md file inside the web part folder, here: [BT - Web Parts](https://github.com/SofiaBind/bindlocalizationproject/tree/master/BT-Web%20Parts). After reading it you'll be able to work with the web part.<br>
 <br> 
 <br>
 
@@ -91,7 +91,7 @@ Let's start the localization process!
 
 ### **Non-translated strings**
 
-When a new web part version is published, new text and labels may be added, which are not yet translated in your translation file.
+When a new web part version is published, new text and labels may be added which are not yet translated in your translation file.
 
 You will identify non-translated strings in the format **##TEXT##**. 
 
