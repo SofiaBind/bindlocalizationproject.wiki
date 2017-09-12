@@ -16,31 +16,31 @@
 ## Active Project
  
 ### BT-Alerts Web Part
- - [Documentation](./BT-Alerts)
+
 
 ### BT-Calendar Web Part
- - [Documentation] 
+
 
 ### BT-Documents Web Part
- - [Documentation] 
+
 
 ### BT-Filters Web Part
- - [Documentation] 
+ 
 
 ### BT-Links Web Part
- - [Documentation] 
+
 
 ### BT-Maps Web Part
- - [Documentation] 
+
 
 ### BT-News Web Part
- - [Documentation] 
+
 
 ### BT-Responsive Video Web Part
- - [Documentation] 
+
 
 ### BT-Slider Web Part
- - [Documentation] 
+
 
 ### BT-Tiles Web Part
- - [Documentation] 
+
