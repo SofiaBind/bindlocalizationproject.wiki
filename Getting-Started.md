@@ -121,7 +121,8 @@ webpart_new_item: {<br>
 - Once you **translate all the non-translated strings**, use [this](https://jscompress.com/) (or another) web application to compress your file.
 - **Check-in** and **publish** the major version.
 
-After all this process, please paste the translation content in a .JSON file, use [this](https://jscompress.com/) (or another) web application to compress your file and upload it to its respective folder, [here](https://github.com/SofiaBind/bindlocalizationproject/tree/master/BT-Web%20Parts) in **BindTuning Localization Project**- - If you are translating the **Tiles:** 3.5.1.14 JSON file, please save it as  **"Tiles" "newlanguage".3.5.1.14.js**
+After all this process, please paste the translation content in a .JSON file, use [this](https://jscompress.com/) (or another) web application to compress your file and upload it to its respective folder, [here](https://github.com/SofiaBind/bindlocalizationproject/tree/master/BT-Web%20Parts) in **BindTuning Localization Project**
+If you are translating the **Tiles:** 3.5.1.14 JSON file, please save it as  **"Tiles" "newlanguage".3.5.1.14.js**
 
 
 
