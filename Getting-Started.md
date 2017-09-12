@@ -2,19 +2,19 @@
 
 **Platform version**
 
-Office 365
-SharePoint 2013
-SharePoint 2016
+Office 365<br>
+SharePoint 2013<br>
+SharePoint 2016<br>
 
 **Browsers**
 
 BindTuning web parts should work in all modern browsers:
 
-Firefox
-Chrome
-Safari
-Opera
-IE9+
+Firefox<br>
+Chrome<br>
+Safari<br>
+Opera<br>
+IE9+<br>
 
 <br>
 Localization is supported starting in the following web part versions:
