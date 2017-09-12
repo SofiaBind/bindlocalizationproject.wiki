@@ -1,3 +1,21 @@
+### Requirements
+
+**Platform version**
+
+Office 365
+SharePoint 2013
+SharePoint 2016
+
+**Browsers**
+
+BindTuning web parts should work in all modern browsers:
+
+Firefox
+Chrome
+Safari
+Opera
+IE9+
+
 <br>
 Localization is supported starting in the following web part versions:
 
