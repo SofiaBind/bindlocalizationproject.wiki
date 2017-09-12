@@ -32,7 +32,9 @@ _Before starting SharePoint Designer is required in order to accomplish the step
 Please go to [bindtuning.com](bindtuning.com/webparts) and click **Start your free trial** and follow the instructions.
 [Here](https://support.bind.pt/hc/en-us/articles/212173366-Install-a-WSP-web-part-sandbox-) you'll find a tutorial to help you in the installation process.
 
-After that, you can find the **Web part Documentation** link in the readme.md file, inside the web part folder, here: [BT - Web Parts](https://github.com/SofiaBind/bindlocalizationproject/tree/master/BT-Web%20Parts). After reading it, you'll be able to work with the web part.
+After that, you can find the **Web part Documentation** link in the readme.md file, inside the web part folder, here: [BT - Web Parts](https://github.com/SofiaBind/bindlocalizationproject/tree/master/BT-Web%20Parts). After reading it, you'll be able to work with the web part.<br>
+<br> 
+<br>
 
 Let's start the localization process!
 
